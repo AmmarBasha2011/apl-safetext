@@ -1,20 +1,20 @@
 {
-  "name": "safetext",
-  "package": "safetext",
-  "version": "1.0.0",
-  "title": "مكتبة safetext — مكتبة safetext للغة APL للغة APL",
-  "description": "مكتبة safetext للغة APL. كلمات عربية للغة APL تلف حزمة safetext.",
-  "entry": "safetext_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "safetext"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "safetext"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-safetext"
+ "name": "safetext",
+ "package": "safetext",
+ "version": "1.0.0",
+ "title": "مكتبة safetext للغة APL",
+ "description": "مكتبة safetext للغة APL. كلمات عربية للغة APL تلف حزمة safetext.",
+ "entry": "safetext_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "safetext"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "safetext"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-safetext"
 }
