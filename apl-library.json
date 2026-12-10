@@ -3,7 +3,7 @@
  "package": "safetext",
  "version": "1.0.0",
  "title": "مكتبة safetext للغة APL",
- "description": "مكتبة safetext للغة APL. كلمات عربية للغة APL تلف حزمة safetext.",
+ "description": "تصفية الكلمات النابية بعدة لغات بأسماء عربية: الفحص والقوائم.",
  "entry": "safetext_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
